@@ -21,7 +21,7 @@ This GitHub profile is where I organize my learning, document projects, and prac
 
 ## Current project
 
-### metroidvania-first
+### First Metroidvania
 
 My first Unity 2D game project.
 
@@ -50,8 +50,7 @@ This project is a learning ground for understanding how games are built step by 
 ## Development setup
 
 - Windows desktop for Unity and game development
-- MacBook for coding, Git, and cross-platform practice
-- Chromebook for school work
+- MacBook for coding, Git, school work, and cross-platform practice
 - GitHub for keeping projects synchronized across devices
 
 ## Languages
