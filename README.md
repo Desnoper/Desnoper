@@ -19,7 +19,7 @@ This GitHub profile is where I organize my learning, document projects, and prac
 - Advanced academic background in math and science
 - Studied Turkish for six years in school
 
-## Current project
+## Current project - 
 
 ### First Metroidvania
 
@@ -37,6 +37,7 @@ This project is a learning ground for understanding how games are built step by 
 - game logic
 - project structure
 - version control
+- attack system
 
 ## Tools
 
